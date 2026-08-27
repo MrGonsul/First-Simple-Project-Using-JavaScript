@@ -1,19 +1,22 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# 🚀 First Simple Project Using JavaScript
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+This is my **first simple project using JavaScript**! 💻
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+I created this project as part of my journey to learn JavaScript and improve my programming skills.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+It may be a small project, but it represents an important first step toward building bigger and more advanced projects in the future. 🔥
 
-Happy Coding!
+## 🛠️ Technologies Used
+
+* HTML
+* CSS
+* JavaScript
+
+## 📚 What I Learned
+
+* JavaScript basics
+* Working with variables and functions
+* Adding interactivity to a website
+* Connecting JavaScript with HTML and CSS
+
+⭐ This is just the beginning of my JavaScript journey!
